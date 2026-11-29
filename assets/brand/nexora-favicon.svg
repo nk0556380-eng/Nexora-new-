@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="nexora-favicon-title">
+  <title id="nexora-favicon-title">Nexora</title>
+  <rect width="512" height="512" rx="112" fill="#FBF3E8"/>
+  <path fill="#0A1A1E" fill-rule="evenodd" d="M160 48H352A112 112 0 0 1 464 160V352A112 112 0 0 1 352 464H160A112 112 0 0 1 48 352V160A112 112 0 0 1 160 48ZM150 140L150 161.7241L148.3277 162.7333L150 165.5044L150 372L222 372L222 284.8187L288.3277 394.7333L326 372L362 372L362 350.2759L363.6723 349.2667L362 346.4956L362 140L290 140L290 227.1813L223.6723 117.2667L186 140Z"/>
+  <circle cx="268" cy="172" r="12" fill="#F4644C"/>
+</svg>

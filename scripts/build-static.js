@@ -33,7 +33,18 @@ fs.mkdirSync(PUBLIC_DIR, { recursive: true });
 for (const page of PAGES) {
   fs.copyFileSync(path.join(ROOT, page), path.join(PUBLIC_DIR, page));
 }
-fs.cpSync(path.join(ROOT, 'assets'), path.join(PUBLIC_DIR, 'assets'), { recursive: true });
+
+// Keep local video/source masters out of the published static site. They are
+// working assets, not pages, and would make every deploy hundreds of MB larger.
+const ASSETS_DIR = path.join(ROOT, 'assets');
+const UNPUBLISHED_ASSET_DIRS = new Set(['output', 'source']);
+fs.cpSync(ASSETS_DIR, path.join(PUBLIC_DIR, 'assets'), {
+  recursive: true,
+  filter: (source) => {
+    const firstSegment = path.relative(ASSETS_DIR, source).split(path.sep)[0];
+    return !UNPUBLISHED_ASSET_DIRS.has(firstSegment);
+  }
+});
 
 const redirects = fs.readFileSync(path.join(TEMPLATES_DIR, '_redirects'), 'utf8')
   .replaceAll('__RENDER_API_URL__', renderApiUrl);

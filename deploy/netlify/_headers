@@ -24,6 +24,11 @@
 /onboarding.html
   Cache-Control: public, max-age=0, must-revalidate
 
+/external-sales-agency
+  Cache-Control: public, max-age=0, must-revalidate
+/external-sales-agency.html
+  Cache-Control: public, max-age=0, must-revalidate
+
 # Private pages and their clean aliases must never be cached.
 /dashboard
   Cache-Control: no-store

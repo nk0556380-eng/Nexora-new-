@@ -8,6 +8,7 @@
 /premium             /             301!
 /login.html          /login        301!
 /onboarding.html     /onboarding   301!
+/external-sales-agency.html /external-sales-agency 301!
 /dashboard.html      /dashboard    301!
 /invoice.html        /invoice      301!
 /client-login.html   /client/login 301!
@@ -18,6 +19,7 @@
 /  /premium.html  200
 /login  /login.html  200
 /onboarding  /onboarding.html  200
+/external-sales-agency  /external-sales-agency.html  200
 /dashboard  /dashboard.html  200
 /invoice/*  /invoice.html  200
 /client/login  /client-login.html  200

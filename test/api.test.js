@@ -83,6 +83,7 @@ test('API responses are marked no-store and never include HSTS over plain HTTP',
 
 test('public pages load and private paths stay blocked', async () => {
   assert.equal((await fetch(base + '/')).status, 200);
+  assert.equal((await fetch(base + '/external-sales-agency')).status, 200);
   assert.equal((await fetch(base + '/onboarding')).status, 200);
   assert.equal((await fetch(base + '/login')).status, 200);
 

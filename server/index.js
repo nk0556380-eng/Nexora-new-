@@ -469,6 +469,8 @@ function sendPage(file, { privatePage = false } = {}) {
 }
 
 app.get('/', sendPage('premium.html'));
+app.get('/external-sales-agency', sendPage('external-sales-agency.html'));
+app.get('/external-sales-agency.html', sendPage('external-sales-agency.html'));
 app.get('/onboarding', sendPage('onboarding.html'));
 app.get('/onboarding.html', sendPage('onboarding.html'));
 app.get('/login', sendPage('login.html'));

@@ -7,8 +7,9 @@ const ROOT = path.join(__dirname, '..');
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const TEMPLATES_DIR = path.join(ROOT, 'deploy', 'netlify');
 const PAGES = [
-  'premium.html', 'onboarding.html', 'login.html', 'dashboard.html', 'invoice.html',
-  'client-login.html', 'client-portal.html', 'client-invoice.html'
+  'premium.html', 'onboarding.html', 'external-sales-agency.html', 'login.html',
+  'dashboard.html', 'invoice.html', 'client-login.html', 'client-portal.html',
+  'client-invoice.html'
 ];
 
 const STATIC_TEMPLATES = ['robots.txt', 'sitemap.xml', 'google7f8c2f6bbd121628.html'];
